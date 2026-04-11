@@ -38,3 +38,5 @@ taskInput.addEventListener('keypress', function (e) {
     addTask();
   }
 });
+
+console.log("Hello World")
